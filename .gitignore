@@ -25,3 +25,6 @@ crashlytics-build.properties
 
 # macOS
 .DS_Store
+
+# Raw data downloads
+Data Processing/data/raw
